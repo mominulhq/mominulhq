@@ -2,7 +2,7 @@
 
 **Research Scientist | Computer Vision | Deep Learning | Explainable AI**
 
-[Portfolio](https://mominulhq.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=X43nhjEAAAAJ&hl=en) · [LinkedIn](https://www.linkedin.com/in/mominulhq/)]
+[Portfolio](https://mominulhq.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=X43nhjEAAAAJ&hl=en) · [LinkedIn](https://www.linkedin.com/in/mominulhq/)
 
 ---
 
